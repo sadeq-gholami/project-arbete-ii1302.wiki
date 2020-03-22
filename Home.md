@@ -2,8 +2,8 @@
 
 
 - **Projektledare** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget ..) (_Projektledare_), se länk
-- **Vision** (_Kundansvarig_), se länk
-- **Krav** (_Kundansvarig_), se länk
-- **Arkitektur** (_Arkitekt_), se länk
-- **Design-Utveckling-implementation-Drift** (_Utvecklingansvarig_), se länk
-- **Test** (_Testansvarig_), se länk
+- **Vision** (_Kundansvarig_), [se länk](https://github.com/sadeq-gholami/project-arbete-ii1302/wiki/1-Vision)
+- **Krav** (_Kundansvarig_), [se länk]()
+- **Arkitektur** (_Arkitekt_), [se länk]()
+- **Design-Utveckling-implementation-Drift** (_Utvecklingansvarig_), [se länk]()
+- **Test** (_Testansvarig_), [se länk]()
