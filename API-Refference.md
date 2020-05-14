@@ -20,32 +20,42 @@ POST display/new/
 BODY:
 { name: <String>, session: <Session> }
 RES:
-display:{
-id: <ObjectID>,
-name: <String>
-},
-error: <Exception>
+{
+  display:{
+    id: <ObjectID>,
+    name: <String>
+  },
+  error: <Exception>
+}
+```
 
+```
 GET display/name/get/<displayId>/
 RES:
-display:{
-id: <ObjectID>,
-name: <String>,
-},
-error: <Exception>
+{
+  display:{
+    id: <ObjectID>,
+    name: <String>,
+  },
+  error: <Exception>
+}
+```
 
+```
 POST display/get/all/
 BODY: 
 { session: <Session> }
 RES:
-displays:[
 {
-_id: <ObjectID>,
-name: <String>
+  displays:[
+    {
+      _id: <ObjectID>,
+      name: <String>
+    }, ...
+  ],
+  error: <Exception>
 }
-],
-error: <Exception>
-
+```
 
 
 
