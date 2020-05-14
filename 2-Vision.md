@@ -16,4 +16,4 @@ The **solution** is digital door display connected via the cloud to a web applic
 The following is an overview of the system in order to provide a high-level understanding of:
 * Context – the people or things that interact with the system (the Actors)
 * Scope – the things of value that the system performs for its Actors (the Use Cases)
-
+![](https://github.com/sadeq-gholami/project-arbete-ii1302/blob/master/git-wiki-material/usecaseModel.png)
