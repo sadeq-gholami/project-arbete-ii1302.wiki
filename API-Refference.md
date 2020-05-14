@@ -2,15 +2,16 @@ API url: https://iot-display.herokuapp.com/
 `
 GET display/get/<displayId>/
 RES:
-display:{
-id: <ObjectID>,
-name: <String>,
-message: <String>,
-scheduled: <Array of Messages>,
-now: <currentTime>
- },
-error: <Exception>
-
+{
+  display:{
+    id: <ObjectID>,
+    name: <String>,
+    message: <String>,
+    scheduled: <Array of Messages>,
+    now: <currentTime>
+  },
+  error: <Exception>
+}
 POST display/new/
 BODY:
 { name: <String>, session: <Session> }
