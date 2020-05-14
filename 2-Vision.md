@@ -10,4 +10,4 @@ The **consequences** are that the user can’t convey new relevant information t
 The **solution** is digital door display connected via the cloud to a web application. The web application can be used on any device with an internet platform such as a browser.
 
 ### Product Position Statement: 
-![](https://github.com/sadeq-gholami/project-arbete-ii1302/blob/master/git-wiki-material/Sk%C3%A4rmklipp1.PNG)
+![](https://github.com/sadeq-gholami/project-arbete-ii1302/blob/master/git-wiki-material/Sk%C3%A4rmklipp.PNG)
