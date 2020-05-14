@@ -1,1 +1,1 @@
-test
+<img src="git-wiki-material/test.png?raw=true"/>
