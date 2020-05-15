@@ -9,7 +9,7 @@ RES:
   display:{
     id: <ObjectID>,
     name: <String>,
-    message: {text: <String>, time: <Date>},
+    message: { text: <String>, time: <Date> },
     scheduled: <Array of Messages>,
     now: <currentTime>
   },
