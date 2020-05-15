@@ -9,7 +9,7 @@ RES:
   display:{
     id: <ObjectID>,
     name: <String>,
-    message: <String>,
+    message: {text: <String>, time: <Date>},
     scheduled: <Array of Messages>,
     now: <currentTime>
   },
@@ -139,7 +139,6 @@ RES:
 {
   accepted: <Boolean>,
   session: <Session>,
-  message: <String>,
   error: <Exception>
 }
 ```
